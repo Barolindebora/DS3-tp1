@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Reserva</title>
+</head>
+<body>
+    <h1>Registro de Reserva:</h1>
+
+    <h2>Por favor complete los campos a continuación</h2>
+
+    <form action="pagina2.html" method="POST">
+       <!---------------------------Campos no habilitados----------------------------------------->
+       
+<div>
+    <label for="origen">Origen:</label>
+    <input type="text" id="origen" name="origen" value="Córdoba" disabled />
+</div>
+
+
+<div>
+    <label for="destino">Destino:</label>
+    <input type="text" id="destino" name="destino" value="Mendoza" disabled />
+</div>
+
+
+<div>
+    <label for="fecha">Fecha de vuelo:</label>
+    <input type="date" id="fecha" name="fecha" disabled />
+</div>
+
+
+<div>
+    <label for="hora">Hora de vuelo:</label>
+    <input type="time" id="hora" name="hora" disabled />
+</div>
+
+
+<div>
+    <label for="clase">Clase:</label>
+    <select id="clase" name="clase">
+        <option value="economica">Económica</option>
+        <option value="ejecutiva">Ejecutiva</option>
+    </select>
+</div>
+
+<div>
+    <label for="cantidad">Cantidad de Pasajes:</label>
+    <input type="number" id="cantidad" name="cantidad" min="1" max="50" required />
+</div>
+
+<div>
+<label for="ubicacion">Ubicación:</label>
+<select id="ubicacion" name="ubicacion">
+<option value="ventanilla">Ventanilla</option>
+<option value="centro">Centro</option>
+<option value="pasillo">Pasillo</option>
+</select>
+</div>
+
+<div>
+<label for="silla">Número  de Silla:</label>
+<input type="number" id="silla" name="silla" min="1" max="50" />
+</div>
+<div>
+    <label for="nombre">Apellido y Nombre:</label>
+    <input type="text" id="nombre" name="nombre" maxlength="100" required />
+</div>
+
+<div>
+    <label for="dni">DNI:</label>
+    <input type="number" id="dni" name="dni" minlength="8" maxlength="8" required />
+</div>
+</div>
+
+<div>
+<label for="nacimiento">Fecha de Nacimiento:</label>
+<input type="date" id="nacimiento" name="nacimiento" />
+</div>
+
+<div>
+<span>Sexo:</span>
+<label><input type="radio" name="sexo" value="F" /> F</label>
+<label><input type="radio" name="sexo" value="M" /> M</label>
+</div>
+
+<div>
+<button type="reset">Cancelar</button>
+<button type="submit">Aceptar</button>
+</div>
+</form>
+
+</body>
+
+<footer>
+<p>Sitio Oficial de Compañía Argentina</p>
+</footer>
+</html>

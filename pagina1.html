@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina 1</title>
+</head>
+<body>
+    <h1>Compañía Argentina</h1>
+    <h2>Gestión de Vuelos</h2>
+    <nav>
+        <!--lista desordenada-->
+        <ul>
+            <li>
+                <a href="pagina2.html">Registrar usuario</a>
+            </li>
+            <li>
+                <a href="consultar-vuelos/reservar">Consultar Vuelos disponibles/reservar</a>
+            </li>
+            <li>
+                <a href="ver-reserva">Ver reservas realizadas</a>
+            </li>
+            <li>
+                <a href="eliminar-reserva">Eliminar reservas realizadas</a>
+            </li>
+        </ul>
+          </nav>
+         <!--formulario-->
+         <h2>Consultar vuelos</h2>
+         <form action="pagina2.html">
+            <label for="origen">Origen:</label>
+         
+            <select name="origen" id="origen">
+                <option value="seleccionar">Seleccione un origen</option>
+                <option value="cordoba">Córdoba</option>
+                <option value="mendoza">Mendoza</option>
+                <option value="tucuman">Tucumán</option>
+            </select>
+            <br>
+            <label for="destino">Destino:</label>
+            <select name="destino" id="destino">
+                <option value="seleccionar">Seleccione un destino</option>
+                <option value="cordoba">Córdoba</option>
+                <option value="mendoza">Mendoza</option>
+                <option value="tucuman">Tucumán</option>
+            </select>
+            <br>
+            <label for="fecha">Fecha:</label>
+            <input type="date" name="fecha" id="fecha" placeholder="Fecha de vuelo">
+            <button type="submit">Buscar</button>
+            <button type="reset">Cancelar</button>
+         </form>
+
+         
+
+</body>
+<footer>
+            <p>Sitio Oficial de Compañía Argentina-2025</p>
+         </footer>
+</html>
