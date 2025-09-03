@@ -1,0 +1,46 @@
+.navbar {
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar .nav-link:hover {
+  background-color: #6c757d; /* gris intermedio */
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+/* Títulos */
+h1 {
+  color: #343a40; /* gris oscuro */
+}
+
+h2 {
+  color: #6c757d; /* gris medio */
+}
+
+/* Formulario */
+form .btn-secondary {
+  background-color: #5a6268; /* tono gris distinto */
+  border: none;
+}
+
+form .btn-secondary:hover {
+  background-color: #444; /* un poco más oscuro al pasar el mouse */
+}
+
+form .btn-outline-secondary:hover {
+  background-color: #ddd;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  background-color: #1e7847;
+}
