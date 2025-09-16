@@ -1,0 +1,21 @@
+EJERCICIO Nº 2
+Enunciado: Gestión de Reservas – Compañía ArgentinaSe requiere mostrar y administrar un listado de reservas de pasajes aéreos en una
+aerolínea ficticia llamada “Compañía Argentina”.
+Cada reserva contiene información del vuelo, datos personales del pasajero y preferencias
+de asiento.
+Requisitos: en el archivo de JavaScript, definir una función constructora llamada Reserva
+que permita crear objetos de tipo reserva. Cada objeto debe almacenar la siguiente información:
+Información del vuelo: destino, origen, fecha y hora.
+Datos del pasajero: nombre completo, DNI, fecha de nacimiento, sexo.
+Preferencias de asiento: clase (Ejecutiva/Económica)
+y ubicación (ventana, pasillo, centro).
+Definir una clase SistemaReservas con:
+✔ un array interno de reservas,
+✔ un método agregarReserva() que añada objetos de tipo reserva,
+En el documento HTML, incluir una tabla vacía que servirá para mostrar las reservas
+cargadas.
+Usando JavaScript nuevamente: Seleccionar el elemento tabla con getElementById.
+Instanciar la clase SistemaReservas y agregar al menos 3 reservas de prueba.
+Recorrer el sistema de reservas y, por cada reserva, crear una fila con el nombre del
+pasajero, el destino del vuelo y la clase seleccionada, y agregarlo al elemento tabla.
+Resolver en un html y un javascritp

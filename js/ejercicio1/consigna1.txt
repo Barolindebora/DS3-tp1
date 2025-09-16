@@ -1,0 +1,5 @@
+EJERCICIO Nº 1
+Definir una función en JavaScript que reciba como parámetro la fecha del vuelo ingresada
+por el usuario. La función debe verificar que la fecha de vuelo no sea anterior a la fecha actual. Si
+la fecha ingresada es anterior, la función debe retornar el mensaje de error: " Fecha de Vuelo
+debe ser Mayor a la Fecha Actual ". Si la fecha es válida, la función debe retornar true.
